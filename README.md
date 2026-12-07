@@ -1,0 +1,1 @@
+# MLOps_LAB_Irrigation_Water_Requirement_for_Precision-Farming
