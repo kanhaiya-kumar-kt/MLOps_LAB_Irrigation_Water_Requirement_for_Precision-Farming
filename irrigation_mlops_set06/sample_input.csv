@@ -1,0 +1,3 @@
+record_id,field_area,soil_moisture,forecast_temperature,forecast_rainfall,wind_speed,crop_stage,irrigation_efficiency,sandy_soil
+sample_001,2.0,25.0,32.0,5.0,10.0,3,80.0,0
+sample_002,4.0,18.0,39.0,1.0,20.0,4,70.0,1

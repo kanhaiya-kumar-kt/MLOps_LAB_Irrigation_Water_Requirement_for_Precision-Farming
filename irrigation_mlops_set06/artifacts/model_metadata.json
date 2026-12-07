@@ -1,0 +1,24 @@
+{
+  "model": "ExtraTrees",
+  "feature_set": "engineered",
+  "selected_by": "pooled validation RMSE",
+  "validation_RMSE": 29.344345005026074,
+  "parameters": {
+    "n_estimators": 200.0,
+    "min_samples_leaf": 1.0
+  },
+  "input_features": [
+    "field_area",
+    "soil_moisture",
+    "forecast_temperature",
+    "forecast_rainfall",
+    "wind_speed",
+    "crop_stage",
+    "irrigation_efficiency",
+    "sandy_soil",
+    "moisture_deficit",
+    "heat_wind_index",
+    "effective_rainfall",
+    "area_stage_interaction"
+  ]
+}
